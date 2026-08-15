@@ -1,0 +1,12 @@
+Feature,Mean_Absolute_SHAP
+smoker_no,7625.6367
+age,3278.1538
+bmi,2093.0718
+children,583.6376
+region_northeast,206.02945
+region_southwest,180.98277
+sex_female,144.57805
+region_northwest,18.728725
+region_southeast,14.416697
+smoker_yes,0.0
+sex_male,0.0

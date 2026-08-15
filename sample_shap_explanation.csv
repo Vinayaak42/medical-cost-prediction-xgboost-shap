@@ -1,0 +1,12 @@
+Feature,SHAP_Value,Absolute_SHAP
+smoker_no,-3649.167,3649.167
+age,1138.5104,1138.5104
+bmi,-1036.1884,1036.1884
+children,615.9123,615.9123
+region_northeast,471.1073,471.1073
+sex_female,155.74864,155.74864
+region_southwest,139.35924,139.35924
+region_northwest,-5.119587,5.119587
+region_southeast,-3.2326689,3.2326689
+smoker_yes,0.0,0.0
+sex_male,0.0,0.0

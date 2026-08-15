@@ -1,0 +1,12 @@
+Feature,Importance
+smoker_no,0.8271662
+bmi,0.08293391
+age,0.04358488
+children,0.012593559
+region_northeast,0.009345218
+region_southwest,0.0075353296
+region_northwest,0.005951722
+sex_female,0.0058616786
+region_southeast,0.005027591
+smoker_yes,0.0
+sex_male,0.0
