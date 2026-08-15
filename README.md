@@ -1126,7 +1126,7 @@ Create an `assets` directory:
 
 ```text
 assets/
-├── app_home.png
+├── app_home.png(https://github.com/Vinayaak42/medical-cost-prediction-xgboost-shap/blob/main/Final_output.png)
 ├── shap_explanation.png
 └── feature_importance.png
 ```
