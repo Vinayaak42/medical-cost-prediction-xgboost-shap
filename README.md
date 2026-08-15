@@ -1513,15 +1513,6 @@ Interested in:
 - Data Analytics
 - MLOps
 
-### Connect
-
-- 💼 LinkedIn: `YOUR_LINKEDIN_URL`
-- 🐙 GitHub: `YOUR_GITHUB_URL`
-
-Replace the placeholders above with your actual profile URLs before publishing.
-
----
-
 # ⭐ Support
 
 If you found this project useful:
